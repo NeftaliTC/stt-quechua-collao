@@ -1,0 +1,24 @@
+# Datos de audio y diccionarios
+/data/*
+!/data/README.md
+
+# Resultados por corrida, predicciones y transcripciones
+/results/*
+!/results/README.md
+
+# Pesos y entornos locales
+*.safetensors
+/models/
+/venv/
+/.venv/
+/.env
+
+# Cachés
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+
+!/results/comparacion_mms_base_vs_entrenado.csv
+
+!/results/comparacion_mms_whisper_por_hablante.csv

@@ -1,0 +1,33 @@
+﻿modelo,version_modelo,conjunto,speaker,n,WER,CER,WER_IC95_inf,WER_IC95_sup,CER_IC95_inf,CER_IC95_sup
+MMS-1B-all,Base sin adaptar,test,TODOS,85,48.21,11.3,42.31,53.9,9.13,14.03
+MMS-1B-all,Base sin adaptar,test,hablante_B01,9,66.67,18.18,,,,
+MMS-1B-all,Base sin adaptar,test,hablante_B02,13,25.93,5.27,,,,
+MMS-1B-all,Base sin adaptar,test,hablante_B03,63,50.6,11.74,,,,
+MMS-1B-all,Base sin adaptar,test_limpio,TODOS,84,47.76,10.9,41.35,52.98,8.75,13.41
+MMS-1B-all,Base sin adaptar,test_limpio,hablante_B01,9,66.67,18.18,,,,
+MMS-1B-all,Base sin adaptar,test_limpio,hablante_B02,13,25.93,5.27,,,,
+MMS-1B-all,Base sin adaptar,test_limpio,hablante_B03,62,50.0,11.23,,,,
+MMS-1B-all,Adaptador quz + Collao,test,TODOS,85,40.18,9.39,34.36,45.58,7.19,12.21
+MMS-1B-all,Adaptador quz + Collao,test,hablante_B01,9,39.39,10.28,,,,
+MMS-1B-all,Adaptador quz + Collao,test,hablante_B02,13,16.67,2.64,,,,
+MMS-1B-all,Adaptador quz + Collao,test,hablante_B03,63,45.38,10.67,,,,
+MMS-1B-all,Adaptador quz + Collao,test_limpio,TODOS,84,39.7,9.02,33.43,45.04,6.81,11.51
+MMS-1B-all,Adaptador quz + Collao,test_limpio,hablante_B01,9,39.39,10.28,,,,
+MMS-1B-all,Adaptador quz + Collao,test_limpio,hablante_B02,13,16.67,2.64,,,,
+MMS-1B-all,Adaptador quz + Collao,test_limpio,hablante_B03,62,44.76,10.19,,,,
+Whisper-small,Base sin ajustar,test,TODOS,85,128.87,38.48,119.11,139.66,34.74,43.03
+Whisper-small,Base sin ajustar,test,hablante_B01,9,136.36,62.45,,,,
+Whisper-small,Base sin ajustar,test,hablante_B02,13,107.41,29.89,,,,
+Whisper-small,Base sin ajustar,test,hablante_B03,63,132.53,37.52,,,,
+Whisper-small,Base sin ajustar,test_limpio,TODOS,84,128.66,38.17,118.48,139.51,34.4,42.39
+Whisper-small,Base sin ajustar,test_limpio,hablante_B01,9,136.36,62.45,,,,
+Whisper-small,Base sin ajustar,test_limpio,hablante_B02,13,107.41,29.89,,,,
+Whisper-small,Base sin ajustar,test_limpio,hablante_B03,62,132.26,37.11,,,,
+Whisper-small,LoRA + Collao,test,TODOS,85,58.04,15.35,52.06,64.2,12.73,18.38
+Whisper-small,LoRA + Collao,test,hablante_B01,9,78.79,27.27,,,,
+Whisper-small,LoRA + Collao,test,hablante_B02,13,44.44,8.35,,,,
+Whisper-small,LoRA + Collao,test,hablante_B03,63,58.23,15.42,,,,
+Whisper-small,LoRA + Collao,test_limpio,TODOS,84,57.61,15.0,51.32,63.31,12.19,17.72
+Whisper-small,LoRA + Collao,test_limpio,hablante_B01,9,78.79,27.27,,,,
+Whisper-small,LoRA + Collao,test_limpio,hablante_B02,13,44.44,8.35,,,,
+Whisper-small,LoRA + Collao,test_limpio,hablante_B03,62,57.66,14.97,,,,

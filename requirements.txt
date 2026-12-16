@@ -1,0 +1,17 @@
+# PyTorch con CUDA se instala aparte, según tu GPU/driver, p. ej.:
+#   pip install torch==2.7.1 --index-url https://download.pytorch.org/whl/cu118
+# En Colab/Kaggle torch ya viene instalado.
+transformers==4.57.6
+peft==0.21.2
+accelerate==1.15.0
+safetensors==0.8.0
+jiwer==4.0.0
+soundfile==0.14.0
+librosa==1.0.0
+numpy==2.5.4
+pandas==3.1.1
+PyYAML==6.0.3
+openpyxl==3.1.5
+# Demo con micrófono (demo.py). gradio 6 sube huggingface-hub a 2.x y rompe transformers 4.57
+gradio==5.50.0
+huggingface-hub>=0.34,<1.0
